@@ -62,7 +62,7 @@ Wake Word Agent (ALWAYS offline)
 Intent Router Agent
     /           \
 Offline         Online
-(Local LLM)     (Sarvam API / Claude)
+(Local LLM)     (Sarvam API / External API)
     \           /
     Response Generation
         ↓
@@ -77,7 +77,7 @@ Display (Animated face + text)
 |-------|------|-------|---------------|
 | Wake Word Agent | Detect "Hey Maya" | Local only | No (offline) |
 | Intent Router | Classify query complexity | Local | No (offline) |
-| Conversation Agent | General chat, STEM Q&A | Sarvam/Claude | Preferred online |
+| Conversation Agent | General chat, STEM Q&A | Sarvam/External API | Preferred online |
 | Math Tutor Agent | Solve + explain math | Local capable | Optional |
 | Story Agent | Hindi/English stories | Online preferred | Optional |
 | Vocabulary Agent | Word of the day | Local | No (offline) |
@@ -187,8 +187,8 @@ Reasons:
 ## 🎯 IMMEDIATE NEXT STEPS
 
 ### Tonight (Sunday)
-- [x] Claude Code generates this context file ✅ (done)
-- [x] Paste to Claude.ai for enrichment ✅ (done)
+- [x] Project context file created ✅ (done)
+- [x] Architecture documentation completed ✅ (done)
 - [x] Save MAYA_CONTEXT.md to GitHub repo ✅ (done)
 - [ ] Rest 😄
 
@@ -213,13 +213,13 @@ Reasons:
 
 ### How to use this file across AI sessions
 
-**Starting Claude.ai session:**
+**For development sessions:**
 ```
-"Here is my MAYA project context: [paste MAYA_CONTEXT.md]
+"Here is my MAYA project context: [reference MAYA_CONTEXT.md]
 Today I want to work on: [specific task]"
 ```
 
-**Starting Claude Code session:**
+**For implementation work:**
 ```
 "Read MAYA_CONTEXT.md first.
 Today's task: [specific task]
