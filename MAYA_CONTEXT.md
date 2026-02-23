@@ -252,6 +252,7 @@ Build it following the architecture defined."
 - 🔄 Hardware procurement planning
 
 ### Pending
+- ⏳ GitHub repo creation
 - ⏳ Development environment setup
 - ⏳ Hello world LangGraph agent
 - ⏳ Hardware purchase (Sim Lim next weekend)

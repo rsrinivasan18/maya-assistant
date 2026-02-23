@@ -72,29 +72,70 @@ Validate entire software stack on laptop before hardware deployment.
 
 ## 🎯 Current Status
 
-- ✅ Project vision and architecture designed
+- ✅ Project vision defined
+- ✅ Architecture designed  
 - ✅ Tech stack selected
 - ✅ Hardware researched (AI HAT+ 2 chosen)
-- 🔄 **GitHub repo created** 
+- ✅ Development strategy (laptop first)
+- ✅ Agent design (8 agents planned)
+- ✅ Project named by daughter
+- ✅ Context document created
+- 🔄 **GitHub repo creation**
 - ⏳ LangGraph hello world agent
 - ⏳ Hardware procurement planning
 
 ## 🚀 Quick Start
 
-*Coming soon - first LangGraph agent...*
+```bash
+# Clone the repository
+git clone https://github.com/rsrinivasan18/maya-assistant.git
+cd maya-assistant
+
+# Set up virtual environment
+python -m venv maya-env
+maya-env\Scripts\activate  # Windows
+# source maya-env/bin/activate  # Linux/Mac
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Coming soon: Run first LangGraph agent
+python src/agents/hello_world_agent.py
+```
 
 ## 🏆 Why MAYA?
 
-**For the family:** Meaningful father-daughter project where she watches Maya being born
+### 1. **Family** ❤️
+Meaningful father-daughter project where she watches Maya being born step by step
 
-**For learning:** Real hands-on experience with LangGraph + edge AI + bilingual NLP
+### 2. **Learning** 📚  
+Real hands-on experience with LangGraph + edge AI + bilingual NLP for production systems
 
-**For career:** Perfect portfolio piece demonstrating:
-- Edge AI deployment on constrained hardware
-- Bilingual NLP (Hindi/English) 
-- LangGraph multi-agent orchestration
-- Hybrid online/offline architecture
+### 3. **Portfolio** 💼
+Perfect demonstration for Lead AI Architect interviews:
+- Edge AI deployment on constrained hardware (Raspberry Pi 5 + Hailo-10H)
+- Bilingual NLP (Hindi/English/Hinglish) - rare skill in the market
+- LangGraph multi-agent orchestration at scale
+- Hybrid online/offline architecture for reliability
+- Persistent memory + evolving personality
 - Multimodal I/O (voice + vision + display)
+- Fully offline capable system
+
+### 4. **Foundation** 🚀
+Stepping stone for agentic Sarasai (stock analysis platform) and future AI projects
+
+### 5. **Reliability** 🏠
+Offline-capable design works reliably after the move to Bhopal, India
+
+## 📊 Hardware Investment
+
+**Total Cost:** ~SGD 445 (≈ ₹25,000)
+- Raspberry Pi 5 (8GB): ~SGD 125
+- AI HAT+ 2 (Hailo-10H, 40 TOPS): ~SGD 175  
+- SunFounder 7" Display: ~SGD 70
+- Accessories (mic, cooler, SD card, PSU): ~SGD 75
+
+**Phase 2:** SunFounder PiDog V2 kit (~SGD 120-150) for robot body
 
 ---
 
